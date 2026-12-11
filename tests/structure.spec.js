@@ -22,3 +22,28 @@ test('フォームがない', async ({ page }) => {
   await page.goto('/');
   await expect(page.locator('form')).toHaveCount(0);
 });
+
+test('「メニューを見る」ボタンが表示され、#menu へ移動する', async ({ page }) => {
+  await page.goto('/');
+  const btn = page.locator('#top a.btn');
+  await expect(btn).toBeVisible();
+  await expect(btn).toHaveText('メニューを見る');
+  await expect(btn).toHaveAttribute('href', '#menu');
+});
+
+for (const width of [320, 375]) {
+  test(`見出しが単語の途中で折り返さない（${width}px）`, async ({ page }) => {
+    await page.setViewportSize({ width, height: 800 });
+    await page.goto('/');
+    const counts = await page.$$eval('#top h1 span', a => a.map(e => e.getClientRects().length));
+    expect(counts).toEqual([1, 1]);
+    const heights = await page.$$eval('#top h1 span', a => a.map(e => e.getBoundingClientRect().height / parseFloat(getComputedStyle(e).lineHeight)));
+    for (const h of heights) expect(h).toBeLessThan(1.5);
+  });
+}
+
+test('altテキストが写真の内容に合っている', async ({ page }) => {
+  await page.goto('/');
+  await expect(page.locator('img[src$="gallery-counter.jpg"]')).toHaveAttribute('alt', '窓際のカウンター席');
+  await expect(page.locator('img[src$="about.jpg"]')).toHaveAttribute('alt', 'ドリップバッグにお湯を注いでいるところ');
+});

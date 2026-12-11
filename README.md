@@ -19,7 +19,7 @@
 
 ## 使った技術
 
-- HTML / CSS / JavaScript（フレームワークなし。JavaScriptは約2つの小さな関数のみ）
+- HTML / CSS / JavaScript（フレームワークなし。JavaScriptは2つの小さな関数のみ）
 - テスト: [Playwright](https://playwright.dev/)（Chromium）
 - 制作: AI（Claude Code）の支援を受けて作成しました。
 
