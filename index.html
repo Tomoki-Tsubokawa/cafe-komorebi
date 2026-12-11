@@ -31,7 +31,98 @@
     </section>
     <section id="menu">
       <h2>メニュー</h2>
-      <p>コーヒー、軽食、スイーツをご用意しています。（仮の文章）</p>
+      <div class="tabs">
+        <div role="tablist" aria-label="メニューの種類">
+          <button type="button" role="tab" id="tab-drink" aria-controls="panel-drink" aria-selected="true">ドリンク</button>
+          <button type="button" role="tab" id="tab-food" aria-controls="panel-food" aria-selected="false">フード</button>
+          <button type="button" role="tab" id="tab-sweets" aria-controls="panel-sweets" aria-selected="false">スイーツ</button>
+        </div>
+        <div role="tabpanel" id="panel-drink" aria-labelledby="tab-drink" class="menu-panel">
+          <h3 class="menu-panel-title">ドリンク</h3>
+          <ul class="menu-list">
+            <li class="menu-item">
+              <div class="menu-photo"></div>
+              <div class="menu-body">
+                <p class="menu-head"><span class="menu-name">ブレンドコーヒー</span><span class="menu-price">480円</span></p>
+                <p class="menu-desc">深煎りで香り高い、毎朝焙煎のブレンド。</p>
+              </div>
+            </li>
+            <li class="menu-item">
+              <div class="menu-photo"></div>
+              <div class="menu-body">
+                <p class="menu-head"><span class="menu-name">カフェラテ</span><span class="menu-price">550円</span></p>
+                <p class="menu-desc">なめらかなミルクとエスプレッソ。</p>
+              </div>
+            </li>
+            <li class="menu-item">
+              <div class="menu-photo"></div>
+              <div class="menu-body">
+                <p class="menu-head"><span class="menu-name">抹茶ラテ</span><span class="menu-price">580円</span></p>
+                <p class="menu-desc">京都産抹茶を使ったほんのり甘いラテ。</p>
+              </div>
+            </li>
+            <li class="menu-item">
+              <div class="menu-photo"></div>
+              <div class="menu-body">
+                <p class="menu-head"><span class="menu-name">アイスコーヒー</span><span class="menu-price">500円</span></p>
+                <p class="menu-desc">水出しでじっくり抽出しました。</p>
+              </div>
+            </li>
+          </ul>
+        </div>
+        <div role="tabpanel" id="panel-food" aria-labelledby="tab-food" class="menu-panel">
+          <h3 class="menu-panel-title">フード</h3>
+          <ul class="menu-list">
+            <li class="menu-item">
+              <div class="menu-photo"></div>
+              <div class="menu-body">
+                <p class="menu-head"><span class="menu-name">アボカドトースト</span><span class="menu-price">880円</span></p>
+                <p class="menu-desc">厚切りの自家製パンにアボカドと半熟卵。</p>
+              </div>
+            </li>
+            <li class="menu-item">
+              <div class="menu-photo"></div>
+              <div class="menu-body">
+                <p class="menu-head"><span class="menu-name">季節のキッシュ</span><span class="menu-price">950円</span></p>
+                <p class="menu-desc">旬の野菜をたっぷり使った日替わり。</p>
+              </div>
+            </li>
+            <li class="menu-item">
+              <div class="menu-photo"></div>
+              <div class="menu-body">
+                <p class="menu-head"><span class="menu-name">かぼちゃのポタージュ</span><span class="menu-price">600円</span></p>
+                <p class="menu-desc">素材の甘みを活かしたやさしい味。</p>
+              </div>
+            </li>
+          </ul>
+        </div>
+        <div role="tabpanel" id="panel-sweets" aria-labelledby="tab-sweets" class="menu-panel">
+          <h3 class="menu-panel-title">スイーツ</h3>
+          <ul class="menu-list">
+            <li class="menu-item">
+              <div class="menu-photo"></div>
+              <div class="menu-body">
+                <p class="menu-head"><span class="menu-name">ベイクドチーズケーキ</span><span class="menu-price">480円</span></p>
+                <p class="menu-desc">濃厚でしっとり、ほろ苦いカラメル添え。</p>
+              </div>
+            </li>
+            <li class="menu-item">
+              <div class="menu-photo"></div>
+              <div class="menu-body">
+                <p class="menu-head"><span class="menu-name">スコーン</span><span class="menu-price">420円</span></p>
+                <p class="menu-desc">焼きたてをクロテッドクリームと。</p>
+              </div>
+            </li>
+            <li class="menu-item">
+              <div class="menu-photo"></div>
+              <div class="menu-body">
+                <p class="menu-head"><span class="menu-name">自家製プリン</span><span class="menu-price">450円</span></p>
+                <p class="menu-desc">昔ながらのかためのプリン。</p>
+              </div>
+            </li>
+          </ul>
+        </div>
+      </div>
     </section>
     <section id="news">
       <h2>お知らせ</h2>
