@@ -47,3 +47,17 @@ test('altテキストが写真の内容に合っている', async ({ page }) => 
   await expect(page.locator('img[src$="gallery-counter.jpg"]')).toHaveAttribute('alt', '窓際のカウンター席');
   await expect(page.locator('img[src$="about.jpg"]')).toHaveAttribute('alt', 'ドリップバッグにお湯を注いでいるところ');
 });
+
+for (const width of [375, 1280]) {
+  test(`架空サンプルのラベルが表示される（${width}px）`, async ({ page }) => {
+    await page.setViewportSize({ width, height: 800 });
+    await page.goto('/');
+    const label = page.locator('.sample-label');
+    await expect(label).toBeVisible();
+    await expect(label).toContainText('架空');
+  });
+}
+test('robots メタが noindex', async ({ page }) => {
+  await page.goto('/');
+  await expect(page.locator('meta[name="robots"]')).toHaveAttribute('content', 'noindex');
+});

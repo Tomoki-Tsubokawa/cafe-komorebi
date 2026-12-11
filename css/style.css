@@ -35,6 +35,16 @@ a { color: inherit; }
   border-bottom: 1px solid var(--line);
 }
 .logo { font-size: 1.25rem; letter-spacing: 0.1em; text-decoration: none; }
+.sample-label {
+  font-size: 0.75rem;
+  line-height: 1.4;
+  letter-spacing: 0.05em;
+  color: var(--gold-ink);
+  border: 1px solid var(--gold-ink);
+  border-radius: 999px;
+  padding: 1px 10px;
+  white-space: nowrap;
+}
 .site-nav { display: flex; flex-wrap: wrap; gap: 8px 24px; }
 .site-nav a { text-decoration: none; }
 
