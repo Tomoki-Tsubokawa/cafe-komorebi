@@ -1,14 +1,11 @@
 {
   "name": "cafe-komorebi",
   "version": "1.0.0",
-  "description": "",
-  "main": "index.js",
+  "private": true,
+  "description": "架空のカフェ「Café こもれび」の1ページ紹介サイト（HTML/CSS/JavaScript、Playwrightでテスト）",
   "scripts": {
     "test": "playwright test"
   },
-  "keywords": [],
-  "author": "",
-  "license": "ISC",
   "type": "commonjs",
   "devDependencies": {
     "@playwright/test": "^1.66.0"

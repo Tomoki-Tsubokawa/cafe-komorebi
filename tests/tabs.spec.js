@@ -43,5 +43,6 @@ test.describe('JavaScript なし', () => {
   test('全パネルが見える', async ({ page }) => {
     await page.goto('/');
     for (const id of ['drink', 'food', 'sweets']) await expect(page.locator(`#panel-${id}`)).toBeVisible();
+    await expect(page.locator('[role=tablist]')).toBeHidden();
   });
 });

@@ -18,6 +18,8 @@ test.describe('スマホ 375px', () => {
     await page.locator('.nav-toggle').click();
     await page.locator('#site-nav a[href="#menu"]').click();
     await expect(page.locator('.nav-toggle')).toHaveAttribute('aria-expanded', 'false');
+    await expect(page.locator('#site-nav')).toBeHidden();
+    await expect(page.locator('.nav-toggle')).toHaveAttribute('aria-label', 'メニューを開く');
   });
   test('キーボードで開ける', async ({ page }) => {
     await page.goto('/');
